@@ -1,4 +1,4 @@
-# Hi there, I'm Sebastián García!
+# Hi there, I'm Sebastian García!
 
 <div>
   <a href="https://github.com/Sebaaasg"><img src="https://readme-typing-svg.demolab.com?font=Ubuntu&weight=700&size=25&duration=2500&pause=1000&color=F7F7F7&background=FFFECD00&multiline=true&repeat=false&width=1000&height=60&lines=Computer+Science+Engineering+Student+at+Universidad+del+Valle+de+Guatemala+(UVG)" alt="Typing SVG" /></a>
